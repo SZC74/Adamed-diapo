@@ -1,0 +1,79 @@
+{
+ "version": 1,
+ "deck": "index.html",
+ "theme": "deck-theme.json",
+ "figures": [
+  {
+   "id": "leak_bench",
+   "skill": "technical-schematics-max",
+   "script": "schematic.py",
+   "spec": "specs/leak_bench.json",
+   "slot": "1680x660px",
+   "options": [],
+   "out": "figures/leak_bench"
+  },
+  {
+   "id": "cascade",
+   "skill": "technical-schematics-max",
+   "script": "schematic.py",
+   "spec": "specs/cascade.json",
+   "slot": "1680x660px",
+   "options": [],
+   "out": "figures/cascade"
+  },
+  {
+   "id": "ahu_booth",
+   "skill": "technical-schematics-max",
+   "script": "schematic.py",
+   "spec": "specs/ahu_booth.json",
+   "slot": "1100x660px",
+   "options": [],
+   "out": "figures/ahu_booth"
+  }
+ ],
+ "equations": [
+  {
+   "id": "eco_energy",
+   "latex": "E_\\mathrm{yr} = \\tau\\,E_\\mathrm{full} + (1-\\tau)\\,E_\\mathrm{reduced} \\\\ P_\\mathrm{coil} = u\\,P_\\mathrm{max}",
+   "slot": "1680x360px",
+   "out": "equations/eco_energy",
+   "size": "fit"
+  },
+  {
+   "id": "eurovent_mean",
+   "latex": "\\overline{\\Delta p} = \\dfrac{2\\,\\Delta p_0 + \\Delta p_\\mathrm{final}}{3} \\qquad W = \\dfrac{q_V\\,\\overline{\\Delta p}\\,t}{1000\\,\\eta}",
+   "slot": "1680x360px",
+   "out": "equations/eurovent_mean",
+   "size": "fit"
+  },
+  {
+   "id": "choked_flow",
+   "latex": "\\dot{m} = C_d\\,A\\,p_0\\,\\dfrac{\\Psi}{\\sqrt{R\\,T_0}} \\qquad \\Psi = \\sqrt{\\gamma}\\,\\left(\\dfrac{2}{\\gamma+1}\\right)^{3} \\approx 0.685",
+   "slot": "1680x360px",
+   "out": "equations/choked_flow",
+   "size": "fit"
+  },
+  {
+   "id": "eurovent_mean_side",
+   "latex": "\\overline{\\Delta p} = \\dfrac{2\\,\\Delta p_0 + \\Delta p_\\mathrm{final}}{3}",
+   "slot": "460x110px",
+   "out": "equations/eurovent_mean_side"
+  }
+ ],
+ "values": [
+  "figures/*.values.json"
+ ],
+ "qa": {
+  "deck": true,
+  "figures": true,
+  "min_text": 28
+ },
+ "deliver": {
+  "images": "small",
+  "pdf": "vector",
+  "min_review_score": 7,
+  "allow_pending_assets": false
+ },
+ "language": "en",
+ "talk_minutes": 7
+}

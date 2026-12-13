@@ -1,0 +1,448 @@
+{
+ "alt": "Schematic of the calibration bench: compressed air network, valve, regulator, upstream pressure gauge, constant-pressure hose, calibrated nozzle and choked jet, observed by an acoustic camera that gives a LeakQ score and decibels but no flow rate. Below, the calibration: at each upstream pressure, the flow rate calculated at the nozzle and the camera readings give two laws, flow rate as a function of the LeakQ score and flow rate as a function of the decibels, then the annual cost of a leak: flow rate times 8,760 hours times the specific energy from the 2021 audit times the price per kWh.",
+ "xlim": [
+  0,
+  1680
+ ],
+ "ylim": [
+  0,
+  660
+ ],
+ "elements": [
+  {
+   "id": "inlet",
+   "type": "arrow",
+   "from": [
+    10,
+    470
+   ],
+   "to": [
+    150,
+    470
+   ]
+  },
+  {
+   "id": "valve",
+   "type": "polygon",
+   "points": [
+    [
+     150,
+     440
+    ],
+    [
+     150,
+     500
+    ],
+    [
+     240,
+     440
+    ],
+    [
+     240,
+     500
+    ]
+   ],
+   "fill": "none"
+  },
+  {
+   "id": "p1",
+   "type": "line",
+   "from": [
+    240,
+    470
+   ],
+   "to": [
+    360,
+    470
+   ]
+  },
+  {
+   "id": "reg",
+   "type": "polygon",
+   "points": [
+    [
+     360,
+     440
+    ],
+    [
+     360,
+     500
+    ],
+    [
+     450,
+     440
+    ],
+    [
+     450,
+     500
+    ]
+   ],
+   "fill": "none"
+  },
+  {
+   "id": "regstem",
+   "type": "line",
+   "from": [
+    405,
+    470
+   ],
+   "to": [
+    405,
+    520
+   ],
+   "pass_through": true
+  },
+  {
+   "id": "regcap",
+   "type": "polygon",
+   "points": [
+    [
+     380,
+     520
+    ],
+    [
+     430,
+     520
+    ],
+    [
+     418,
+     548
+    ],
+    [
+     392,
+     548
+    ]
+   ],
+   "fill": "none"
+  },
+  {
+   "id": "p2",
+   "type": "line",
+   "from": [
+    450,
+    470
+   ],
+   "to": [
+    690,
+    470
+   ]
+  },
+  {
+   "id": "gstem",
+   "type": "line",
+   "from": [
+    570,
+    470
+   ],
+   "to": [
+    570,
+    528
+   ]
+  },
+  {
+   "id": "gauge",
+   "type": "circle",
+   "x": 570,
+   "y": 570,
+   "r": 42
+  },
+  {
+   "id": "needle",
+   "type": "line",
+   "from": [
+    570,
+    570
+   ],
+   "to": [
+    594,
+    594
+   ],
+   "allow_overlap": true,
+   "z": "front"
+  },
+  {
+   "id": "hose",
+   "type": "cable",
+   "from": [
+    690,
+    470
+   ],
+   "to": [
+    930,
+    470
+   ],
+   "sag": 45
+  },
+  {
+   "id": "nozzle",
+   "type": "box",
+   "x": 930,
+   "y": 454,
+   "w": 64,
+   "h": 32,
+   "fill": "ink",
+   "radius_px": 4
+  },
+  {
+   "id": "jet",
+   "type": "polygon",
+   "points": [
+    [
+     1000,
+     470
+    ],
+    [
+     1210,
+     433
+    ],
+    [
+     1210,
+     507
+    ]
+   ],
+   "fill": {
+    "color": "accent",
+    "alpha": 0.3
+   },
+   "stroke": false
+  },
+  {
+   "id": "strap",
+   "type": "box",
+   "x": 1386,
+   "y": 448,
+   "w": 18,
+   "h": 104,
+   "fill": "ink",
+   "radius_px": 5
+  },
+  {
+   "id": "cam",
+   "type": "box",
+   "x": 1400,
+   "y": 425,
+   "w": 260,
+   "h": 150,
+   "radius_px": 20
+  },
+  {
+   "id": "screen",
+   "type": "box",
+   "x": 1416,
+   "y": 441,
+   "w": 196,
+   "h": 118,
+   "fill": "ink",
+   "radius_px": 10,
+   "z": "front"
+  },
+  {
+   "id": "sight",
+   "type": "arrow",
+   "from": [
+    1225,
+    470
+   ],
+   "to": "strap",
+   "dash": true,
+   "color": "muted"
+  },
+  {
+   "type": "text",
+   "x": 80,
+   "y": 505,
+   "text": "network",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 195,
+   "y": 405,
+   "text": "valve",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 405,
+   "y": 405,
+   "text": "regulator",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 630,
+   "y": 578,
+   "text": "pressure gauge (upstream pressure)",
+   "ha": "left",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 810,
+   "y": 380,
+   "text": "constant-pressure hose",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 962,
+   "y": 520,
+   "text": "calibrated nozzle",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 1105,
+   "y": 395,
+   "text": "choked jet",
+   "color": "accent",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 1530,
+   "y": 620,
+   "text": "acoustic camera",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 1530,
+   "y": 392,
+   "text": "LeakQ score and dB",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 1530,
+   "y": 342,
+   "text": "but no flow rate",
+   "color": "muted",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 10,
+   "y": 290,
+   "text": "Calibration at each upstream pressure, then cost",
+   "ha": "left",
+   "bold": true,
+   "color": "accent",
+   "fixed": true
+  },
+  {
+   "id": "A",
+   "type": "box",
+   "x": 10,
+   "y": 160,
+   "w": 430,
+   "h": 80,
+   "label": "flow rate at the nozzle",
+   "label_pos": "inside"
+  },
+  {
+   "id": "B",
+   "type": "box",
+   "x": 10,
+   "y": 40,
+   "w": 430,
+   "h": 80,
+   "label": "LeakQ score and dB (camera)",
+   "label_pos": "inside"
+  },
+  {
+   "id": "C",
+   "type": "box",
+   "x": 560,
+   "y": 40,
+   "w": 400,
+   "h": 200,
+   "fill": {
+    "color": "accent",
+    "alpha": 0.12
+   }
+  },
+  {
+   "type": "arrow",
+   "from": "A.right",
+   "to": "C.left+0.8"
+  },
+  {
+   "type": "arrow",
+   "from": "B.right",
+   "to": "C.left+0.2"
+  },
+  {
+   "type": "text",
+   "x": 760,
+   "y": 198,
+   "text": "two calibration laws",
+   "inside": "C",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 760,
+   "y": 133,
+   "text": "flow = f(LeakQ)",
+   "size": 34,
+   "inside": "C",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 760,
+   "y": 78,
+   "text": "flow = f(dB)",
+   "size": 34,
+   "inside": "C",
+   "fixed": true
+  },
+  {
+   "id": "D",
+   "type": "box",
+   "x": 1060,
+   "y": 40,
+   "w": 615,
+   "h": 200
+  },
+  {
+   "type": "arrow",
+   "from": "C.right",
+   "to": "D.left"
+  },
+  {
+   "type": "text",
+   "x": 1367,
+   "y": 205,
+   "text": "annual cost of a leak",
+   "inside": "D",
+   "fixed": true,
+   "bold": true
+  },
+  {
+   "type": "text",
+   "x": 1367,
+   "y": 158,
+   "text": "flow × 8,760 h (network pressurised)",
+   "inside": "D",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 1367,
+   "y": 112,
+   "text": "× specific energy (2021 audit)",
+   "inside": "D",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 1367,
+   "y": 66,
+   "text": "× price per kWh",
+   "inside": "D",
+   "fixed": true
+  }
+ ]
+}

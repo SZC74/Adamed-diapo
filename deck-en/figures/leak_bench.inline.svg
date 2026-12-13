@@ -1,0 +1,979 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1680 660" xmlns="http://www.w3.org/2000/svg" class="tf-figure" width="1680" height="660" style="aspect-ratio: 1680 / 660" data-viewbox="0 0 1680 660" data-min-text="28" data-slot="1680x660" preserveAspectRatio="xMinYMin meet" role="img" aria-label="Schematic of the calibration bench: compressed air network, valve, regulator, upstream pressure gauge, constant-pressure hose, calibrated nozzle and choked jet, observed by an acoustic camera that gives a LeakQ score and decibels but no flow rate. Below, the calibration: at each upstream pressure, the flow rate calculated at the nozzle and the camera readings give two laws, flow rate as a function of the LeakQ score and flow rate as a function of the decibels, then the annual cost of a leak: flow rate times 8,760 hours times the specific energy from the 2021 audit times the price per kWh.">
+ <title>Schematic of the calibration bench: compressed air network, valve, regulator, upstream pressure gauge, constant-pressure hose, calibrated nozzle and choked jet, observed by an acoustic camera that gives a LeakQ score and decibels but no flow rate. Below, the calibration: at each upstream pressure, the flow rate calculated at the nozzle and the camera readings give two laws, flow rate as a function of the LeakQ score and flow rate as a function of the decibels, then the annual cost of a leak: flow rate times 8,760 hours times the specific energy from the 2021 audit times the price per kWh.</title>
+ <defs>
+  <style type="text/css">.tf-figure *{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="tf-leak-bench-figure_1">
+  <g id="tf-leak-bench-patch_1">
+   <path d="M 0 660 
+L 1680 660 
+L 1680 0 
+L 0 0 
+L 0 660 
+z
+" style="fill: none; opacity: 0"/>
+  </g>
+  <g id="tf-leak-bench-axes_1">
+   <g id="tf-leak-bench-tf-line--0" class="tf-line">
+    <path d="M 246.109091 191.425455 
+L 364.887273 191.425455 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-line--1" class="tf-line">
+    <path d="M 409.429091 191.425455 
+L 409.429091 141.934545 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-line--2" class="tf-line">
+    <path d="M 453.970909 191.425455 
+L 691.527273 191.425455 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-line--3" class="tf-line">
+    <path d="M 572.749091 191.425455 
+L 572.749091 134.016 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-cable--4" class="tf-cable">
+    <path d="M 691.527273 191.425455 
+L 693.523545 192.910077 
+L 695.519817 194.369536 
+L 697.516089 195.803833 
+L 699.512361 197.212966 
+L 701.508633 198.596936 
+L 703.504905 199.955743 
+L 705.501176 201.289387 
+L 707.497448 202.597867 
+L 709.49372 203.881185 
+L 711.489992 205.13934 
+L 713.486264 206.372331 
+L 715.482536 207.58016 
+L 717.478808 208.762825 
+L 719.47508 209.920327 
+L 721.471352 211.052666 
+L 723.467624 212.159842 
+L 725.463896 213.241855 
+L 727.460168 214.298705 
+L 729.45644 215.330392 
+L 731.452712 216.336916 
+L 733.448984 217.318276 
+L 735.445256 218.274474 
+L 737.441528 219.205508 
+L 739.4378 220.111379 
+L 741.434072 220.992088 
+L 743.430344 221.847633 
+L 745.426616 222.678015 
+L 747.422888 223.483234 
+L 749.41916 224.26329 
+L 751.415432 225.018182 
+L 753.411704 225.747912 
+L 755.407976 226.452479 
+L 757.404248 227.131882 
+L 759.400519 227.786122 
+L 761.396791 228.4152 
+L 763.393063 229.019114 
+L 765.389335 229.597865 
+L 767.385607 230.151453 
+L 769.381879 230.679878 
+L 771.378151 231.18314 
+L 773.374423 231.661239 
+L 775.370695 232.114174 
+L 777.366967 232.541947 
+L 779.363239 232.944556 
+L 781.359511 233.322003 
+L 783.355783 233.674286 
+L 785.352055 234.001406 
+L 787.348327 234.303363 
+L 789.344599 234.580157 
+L 791.340871 234.831788 
+L 793.337143 235.058256 
+L 795.333415 235.259561 
+L 797.329687 235.435702 
+L 799.325959 235.586681 
+L 801.322231 235.712496 
+L 803.318503 235.813149 
+L 805.314775 235.888638 
+L 807.311047 235.938964 
+L 809.307319 235.964127 
+L 811.303591 235.964127 
+L 813.299862 235.938964 
+L 815.296134 235.888638 
+L 817.292406 235.813149 
+L 819.288678 235.712496 
+L 821.28495 235.586681 
+L 823.281222 235.435702 
+L 825.277494 235.259561 
+L 827.273766 235.058256 
+L 829.270038 234.831788 
+L 831.26631 234.580157 
+L 833.262582 234.303363 
+L 835.258854 234.001406 
+L 837.255126 233.674286 
+L 839.251398 233.322003 
+L 841.24767 232.944556 
+L 843.243942 232.541947 
+L 845.240214 232.114174 
+L 847.236486 231.661239 
+L 849.232758 231.18314 
+L 851.22903 230.679878 
+L 853.225302 230.151453 
+L 855.221574 229.597865 
+L 857.217846 229.019114 
+L 859.214118 228.4152 
+L 861.21039 227.786122 
+L 863.206662 227.131882 
+L 865.202934 226.452479 
+L 867.199206 225.747912 
+L 869.195477 225.018182 
+L 871.191749 224.26329 
+L 873.188021 223.483234 
+L 875.184293 222.678015 
+L 877.180565 221.847633 
+L 879.176837 220.992088 
+L 881.173109 220.111379 
+L 883.169381 219.205508 
+L 885.165653 218.274474 
+L 887.161925 217.318276 
+L 889.158197 216.336916 
+L 891.154469 215.330392 
+L 893.150741 214.298705 
+L 895.147013 213.241855 
+L 897.143285 212.159842 
+L 899.139557 211.052666 
+L 901.135829 209.920327 
+L 903.132101 208.762825 
+L 905.128373 207.58016 
+L 907.124645 206.372331 
+L 909.120917 205.13934 
+L 911.117189 203.881185 
+L 913.113461 202.597867 
+L 915.109733 201.289387 
+L 917.106005 199.955743 
+L 919.102277 198.596936 
+L 921.098549 197.212966 
+L 923.09482 195.803833 
+L 925.091092 194.369536 
+L 927.087364 192.910077 
+L 929.083636 191.425455 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 3.733333"/>
+   </g>
+   <g id="tf-leak-bench-tf-line--38" class="tf-line">
+    <path d="M 691.527273 191.425455 
+L 687.047273 191.425455 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667; stroke-linecap: round"/>
+   </g>
+   <g id="tf-leak-bench-tf-cable--39" class="tf-cable">
+    <path d="M 691.527273 191.425455 
+L 693.523545 192.910077 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 3.733333; stroke-linecap: round"/>
+   </g>
+   <g id="tf-leak-bench-tf-polygon--5" class="tf-polygon">
+    <path d="M 157.025455 221.12 
+L 157.025455 161.730909 
+L 246.109091 221.12 
+L 246.109091 161.730909 
+L 157.025455 221.12 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-polygon--6" class="tf-polygon">
+    <path d="M 364.887273 221.12 
+L 364.887273 161.730909 
+L 453.970909 221.12 
+L 453.970909 161.730909 
+L 364.887273 221.12 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-polygon--7" class="tf-polygon">
+    <path d="M 384.683636 141.934545 
+L 434.174545 141.934545 
+L 422.296727 114.219636 
+L 396.561455 114.219636 
+L 384.683636 141.934545 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-circle--8" class="tf-circle">
+    <path d="M 614.321455 92.443636 
+L 614.230562 89.696095 
+L 613.958281 86.960567 
+L 613.505803 84.249016 
+L 612.875107 81.573297 
+L 612.068949 78.945112 
+L 611.090856 76.375952 
+L 609.945104 73.877053 
+L 608.636703 71.45934 
+L 607.171375 69.133386 
+L 605.555527 66.909362 
+L 603.796225 64.796993 
+L 601.901162 62.805516 
+L 599.878623 60.943638 
+L 597.737455 59.219502 
+L 595.487019 57.640647 
+L 593.137155 56.213976 
+L 590.69814 54.945729 
+L 588.180638 53.84145 
+L 585.595658 52.905969 
+L 582.954503 52.143376 
+L 580.268722 51.557006 
+L 577.55006 51.149422 
+L 574.810405 50.922408 
+L 572.061736 50.876955 
+L 569.316072 51.013263 
+L 566.585421 51.330736 
+L 563.881721 51.827985 
+L 561.216796 52.502835 
+L 558.602299 53.352337 
+L 556.049663 54.372775 
+L 553.570048 55.559687 
+L 551.174299 56.907883 
+L 548.872891 58.411468 
+L 546.675887 60.063867 
+L 544.592895 61.857854 
+L 542.633023 63.785586 
+L 540.804841 65.838631 
+L 539.116342 68.008014 
+L 537.574911 70.284248 
+L 536.187288 72.657378 
+L 534.959541 75.117029 
+L 533.897037 77.652445 
+L 533.004424 80.252539 
+L 532.285604 82.905942 
+L 531.74372 85.60105 
+L 531.381143 88.32608 
+L 531.199457 91.069114 
+L 531.199457 93.818159 
+L 531.381143 96.561193 
+L 531.74372 99.286223 
+L 532.285604 101.981331 
+L 533.004424 104.634734 
+L 533.897037 107.234828 
+L 534.959541 109.770243 
+L 536.187288 112.229894 
+L 537.574911 114.603025 
+L 539.116342 116.879259 
+L 540.804841 119.048641 
+L 542.633023 121.101687 
+L 544.592895 123.029418 
+L 546.675887 124.823406 
+L 548.872891 126.475805 
+L 551.174299 127.97939 
+L 553.570048 129.327586 
+L 556.049663 130.514498 
+L 558.602299 131.534936 
+L 561.216796 132.384438 
+L 563.881721 133.059288 
+L 566.585421 133.556537 
+L 569.316072 133.874009 
+L 572.061736 134.010317 
+L 574.810405 133.964865 
+L 577.55006 133.73785 
+L 580.268722 133.330267 
+L 582.954503 132.743897 
+L 585.595658 131.981304 
+L 588.180638 131.045823 
+L 590.69814 129.941544 
+L 593.137155 128.673296 
+L 595.487019 127.246626 
+L 597.737455 125.66777 
+L 599.878623 123.943634 
+L 601.901162 122.081757 
+L 603.796225 120.09028 
+L 605.555527 117.977911 
+L 607.171375 115.753887 
+L 608.636703 113.427933 
+L 609.945104 111.01022 
+L 611.090856 108.51132 
+L 612.068949 105.942161 
+L 612.875107 103.313976 
+L 613.505803 100.638257 
+L 613.958281 97.926706 
+L 614.230562 95.191178 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--slide-bg, #F3F1EA)"/>
+   </g>
+   <g id="tf-leak-bench-tf-circle--9" class="tf-circle">
+    <path d="M 614.321455 92.443636 
+L 614.230562 89.696095 
+L 613.958281 86.960567 
+L 613.505803 84.249016 
+L 612.875107 81.573297 
+L 612.068949 78.945112 
+L 611.090856 76.375952 
+L 609.945104 73.877053 
+L 608.636703 71.45934 
+L 607.171375 69.133386 
+L 605.555527 66.909362 
+L 603.796225 64.796993 
+L 601.901162 62.805516 
+L 599.878623 60.943638 
+L 597.737455 59.219502 
+L 595.487019 57.640647 
+L 593.137155 56.213976 
+L 590.69814 54.945729 
+L 588.180638 53.84145 
+L 585.595658 52.905969 
+L 582.954503 52.143376 
+L 580.268722 51.557006 
+L 577.55006 51.149422 
+L 574.810405 50.922408 
+L 572.061736 50.876955 
+L 569.316072 51.013263 
+L 566.585421 51.330736 
+L 563.881721 51.827985 
+L 561.216796 52.502835 
+L 558.602299 53.352337 
+L 556.049663 54.372775 
+L 553.570048 55.559687 
+L 551.174299 56.907883 
+L 548.872891 58.411468 
+L 546.675887 60.063867 
+L 544.592895 61.857854 
+L 542.633023 63.785586 
+L 540.804841 65.838631 
+L 539.116342 68.008014 
+L 537.574911 70.284248 
+L 536.187288 72.657378 
+L 534.959541 75.117029 
+L 533.897037 77.652445 
+L 533.004424 80.252539 
+L 532.285604 82.905942 
+L 531.74372 85.60105 
+L 531.381143 88.32608 
+L 531.199457 91.069114 
+L 531.199457 93.818159 
+L 531.381143 96.561193 
+L 531.74372 99.286223 
+L 532.285604 101.981331 
+L 533.004424 104.634734 
+L 533.897037 107.234828 
+L 534.959541 109.770243 
+L 536.187288 112.229894 
+L 537.574911 114.603025 
+L 539.116342 116.879259 
+L 540.804841 119.048641 
+L 542.633023 121.101687 
+L 544.592895 123.029418 
+L 546.675887 124.823406 
+L 548.872891 126.475805 
+L 551.174299 127.97939 
+L 553.570048 129.327586 
+L 556.049663 130.514498 
+L 558.602299 131.534936 
+L 561.216796 132.384438 
+L 563.881721 133.059288 
+L 566.585421 133.556537 
+L 569.316072 133.874009 
+L 572.061736 134.010317 
+L 574.810405 133.964865 
+L 577.55006 133.73785 
+L 580.268722 133.330267 
+L 582.954503 132.743897 
+L 585.595658 131.981304 
+L 588.180638 131.045823 
+L 590.69814 129.941544 
+L 593.137155 128.673296 
+L 595.487019 127.246626 
+L 597.737455 125.66777 
+L 599.878623 123.943634 
+L 601.901162 122.081757 
+L 603.796225 120.09028 
+L 605.555527 117.977911 
+L 607.171375 115.753887 
+L 608.636703 113.427933 
+L 609.945104 111.01022 
+L 611.090856 108.51132 
+L 612.068949 105.942161 
+L 612.875107 103.313976 
+L 613.505803 100.638257 
+L 613.958281 97.926706 
+L 614.230562 95.191178 
+L 614.321455 92.443636 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--10" class="tf-box">
+    <path d="M 988.432 175.588364 
+L 989.668068 175.784138 
+L 990.783141 176.352296 
+L 991.668068 177.237223 
+L 992.236226 178.352296 
+L 992.432 179.588364 
+L 992.432 203.262545 
+L 992.236226 204.498613 
+L 991.668068 205.613686 
+L 990.783141 206.498613 
+L 989.668068 207.066772 
+L 988.432 207.262545 
+L 933.083636 207.262545 
+L 931.847568 207.066772 
+L 930.732495 206.498613 
+L 929.847568 205.613686 
+L 929.27941 204.498613 
+L 929.083636 203.262545 
+L 929.083636 179.588364 
+L 929.27941 178.352296 
+L 929.847568 177.237223 
+L 930.732495 176.352296 
+L 931.847568 175.784138 
+L 933.083636 175.588364 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--ink, #14202B)"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--11" class="tf-box">
+    <path d="M 988.432 175.588364 
+L 989.668068 175.784138 
+L 990.783141 176.352296 
+L 991.668068 177.237223 
+L 992.236226 178.352296 
+L 992.432 179.588364 
+L 992.432 203.262545 
+L 992.236226 204.498613 
+L 991.668068 205.613686 
+L 990.783141 206.498613 
+L 989.668068 207.066772 
+L 988.432 207.262545 
+L 933.083636 207.262545 
+L 931.847568 207.066772 
+L 930.732495 206.498613 
+L 929.847568 205.613686 
+L 929.27941 204.498613 
+L 929.083636 203.262545 
+L 929.083636 179.588364 
+L 929.27941 178.352296 
+L 929.847568 177.237223 
+L 930.732495 176.352296 
+L 931.847568 175.784138 
+L 933.083636 175.588364 
+L 988.432 175.588364 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-polygon--12" class="tf-polygon">
+    <path d="M 998.370909 191.425455 
+L 1206.232727 228.048727 
+L 1206.232727 154.802182 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--accent, #0E8A7E); opacity: 0.3"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--13" class="tf-box">
+    <path d="M 1393.257455 110.260364 
+L 1394.80254 110.505081 
+L 1396.196381 111.215279 
+L 1397.30254 112.321437 
+L 1398.012737 113.715279 
+L 1398.257455 115.260364 
+L 1398.257455 208.201455 
+L 1398.012737 209.74654 
+L 1397.30254 211.140381 
+L 1396.196381 212.24654 
+L 1394.80254 212.956737 
+L 1393.257455 213.201455 
+L 1385.440727 213.201455 
+L 1383.895642 212.956737 
+L 1382.501801 212.24654 
+L 1381.395642 211.140381 
+L 1380.685445 209.74654 
+L 1380.440727 208.201455 
+L 1380.440727 115.260364 
+L 1380.685445 113.715279 
+L 1381.395642 112.321437 
+L 1382.501801 111.215279 
+L 1383.895642 110.505081 
+L 1385.440727 110.260364 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--ink, #14202B)"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--14" class="tf-box">
+    <path d="M 1393.257455 110.260364 
+L 1394.80254 110.505081 
+L 1396.196381 111.215279 
+L 1397.30254 112.321437 
+L 1398.012737 113.715279 
+L 1398.257455 115.260364 
+L 1398.257455 208.201455 
+L 1398.012737 209.74654 
+L 1397.30254 211.140381 
+L 1396.196381 212.24654 
+L 1394.80254 212.956737 
+L 1393.257455 213.201455 
+L 1385.440727 213.201455 
+L 1383.895642 212.956737 
+L 1382.501801 212.24654 
+L 1381.395642 211.140381 
+L 1380.685445 209.74654 
+L 1380.440727 208.201455 
+L 1380.440727 115.260364 
+L 1380.685445 113.715279 
+L 1381.395642 112.321437 
+L 1382.501801 111.215279 
+L 1383.895642 110.505081 
+L 1385.440727 110.260364 
+L 1393.257455 110.260364 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--15" class="tf-box">
+    <path d="M 1631.650909 87.494545 
+L 1637.831249 88.473415 
+L 1643.406614 91.314206 
+L 1647.831249 95.73884 
+L 1650.672039 101.314206 
+L 1651.650909 107.494545 
+L 1651.650909 215.967273 
+L 1650.672039 222.147613 
+L 1647.831249 227.722978 
+L 1643.406614 232.147613 
+L 1637.831249 234.988403 
+L 1631.650909 235.967273 
+L 1414.298182 235.967273 
+L 1408.117842 234.988403 
+L 1402.542477 232.147613 
+L 1398.117842 227.722978 
+L 1395.277051 222.147613 
+L 1394.298182 215.967273 
+L 1394.298182 107.494545 
+L 1395.277051 101.314206 
+L 1398.117842 95.73884 
+L 1402.542477 91.314206 
+L 1408.117842 88.473415 
+L 1414.298182 87.494545 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--slide-bg, #F3F1EA)"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--16" class="tf-box">
+    <path d="M 1631.650909 87.494545 
+L 1637.831249 88.473415 
+L 1643.406614 91.314206 
+L 1647.831249 95.73884 
+L 1650.672039 101.314206 
+L 1651.650909 107.494545 
+L 1651.650909 215.967273 
+L 1650.672039 222.147613 
+L 1647.831249 227.722978 
+L 1643.406614 232.147613 
+L 1637.831249 234.988403 
+L 1631.650909 235.967273 
+L 1414.298182 235.967273 
+L 1408.117842 234.988403 
+L 1402.542477 232.147613 
+L 1398.117842 227.722978 
+L 1395.277051 222.147613 
+L 1394.298182 215.967273 
+L 1394.298182 107.494545 
+L 1395.277051 101.314206 
+L 1398.117842 95.73884 
+L 1402.542477 91.314206 
+L 1408.117842 88.473415 
+L 1414.298182 87.494545 
+L 1631.650909 87.494545 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--17" class="tf-box">
+    <path d="M 440.712727 419.083636 
+L 441.751024 419.248086 
+L 442.687686 419.725339 
+L 443.431024 420.468678 
+L 443.908277 421.405339 
+L 444.072727 422.443636 
+L 444.072727 494.909091 
+L 443.908277 495.947388 
+L 443.431024 496.884049 
+L 442.687686 497.627388 
+L 441.751024 498.104641 
+L 440.712727 498.269091 
+L 21.810909 498.269091 
+L 20.772612 498.104641 
+L 19.835951 497.627388 
+L 19.092612 496.884049 
+L 18.615359 495.947388 
+L 18.450909 494.909091 
+L 18.450909 422.443636 
+L 18.615359 421.405339 
+L 19.092612 420.468678 
+L 19.835951 419.725339 
+L 20.772612 419.248086 
+L 21.810909 419.083636 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--slide-bg, #F3F1EA)"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--18" class="tf-box">
+    <path d="M 440.712727 419.083636 
+L 441.751024 419.248086 
+L 442.687686 419.725339 
+L 443.431024 420.468678 
+L 443.908277 421.405339 
+L 444.072727 422.443636 
+L 444.072727 494.909091 
+L 443.908277 495.947388 
+L 443.431024 496.884049 
+L 442.687686 497.627388 
+L 441.751024 498.104641 
+L 440.712727 498.269091 
+L 21.810909 498.269091 
+L 20.772612 498.104641 
+L 19.835951 497.627388 
+L 19.092612 496.884049 
+L 18.615359 495.947388 
+L 18.450909 494.909091 
+L 18.450909 422.443636 
+L 18.615359 421.405339 
+L 19.092612 420.468678 
+L 19.835951 419.725339 
+L 20.772612 419.248086 
+L 21.810909 419.083636 
+L 440.712727 419.083636 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--19" class="tf-box">
+    <path d="M 440.712727 537.861818 
+L 441.751024 538.026268 
+L 442.687686 538.503521 
+L 443.431024 539.24686 
+L 443.908277 540.183521 
+L 444.072727 541.221818 
+L 444.072727 613.687273 
+L 443.908277 614.72557 
+L 443.431024 615.662231 
+L 442.687686 616.40557 
+L 441.751024 616.882823 
+L 440.712727 617.047273 
+L 21.810909 617.047273 
+L 20.772612 616.882823 
+L 19.835951 616.40557 
+L 19.092612 615.662231 
+L 18.615359 614.72557 
+L 18.450909 613.687273 
+L 18.450909 541.221818 
+L 18.615359 540.183521 
+L 19.092612 539.24686 
+L 19.835951 538.503521 
+L 20.772612 538.026268 
+L 21.810909 537.861818 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--slide-bg, #F3F1EA)"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--20" class="tf-box">
+    <path d="M 440.712727 537.861818 
+L 441.751024 538.026268 
+L 442.687686 538.503521 
+L 443.431024 539.24686 
+L 443.908277 540.183521 
+L 444.072727 541.221818 
+L 444.072727 613.687273 
+L 443.908277 614.72557 
+L 443.431024 615.662231 
+L 442.687686 616.40557 
+L 441.751024 616.882823 
+L 440.712727 617.047273 
+L 21.810909 617.047273 
+L 20.772612 616.882823 
+L 19.835951 616.40557 
+L 19.092612 615.662231 
+L 18.615359 614.72557 
+L 18.450909 613.687273 
+L 18.450909 541.221818 
+L 18.615359 540.183521 
+L 19.092612 539.24686 
+L 19.835951 538.503521 
+L 20.772612 538.026268 
+L 21.810909 537.861818 
+L 440.712727 537.861818 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--21" class="tf-box">
+    <path d="M 955.418182 419.083636 
+L 956.456479 419.248086 
+L 957.39314 419.725339 
+L 958.136479 420.468678 
+L 958.613732 421.405339 
+L 958.778182 422.443636 
+L 958.778182 613.687273 
+L 958.613732 614.72557 
+L 958.136479 615.662231 
+L 957.39314 616.40557 
+L 956.456479 616.882823 
+L 955.418182 617.047273 
+L 566.210909 617.047273 
+L 565.172612 616.882823 
+L 564.235951 616.40557 
+L 563.492612 615.662231 
+L 563.015359 614.72557 
+L 562.850909 613.687273 
+L 562.850909 422.443636 
+L 563.015359 421.405339 
+L 563.492612 420.468678 
+L 564.235951 419.725339 
+L 565.172612 419.248086 
+L 566.210909 419.083636 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--accent, #0E8A7E); opacity: 0.12"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--22" class="tf-box">
+    <path d="M 955.418182 419.083636 
+L 956.456479 419.248086 
+L 957.39314 419.725339 
+L 958.136479 420.468678 
+L 958.613732 421.405339 
+L 958.778182 422.443636 
+L 958.778182 613.687273 
+L 958.613732 614.72557 
+L 958.136479 615.662231 
+L 957.39314 616.40557 
+L 956.456479 616.882823 
+L 955.418182 617.047273 
+L 566.210909 617.047273 
+L 565.172612 616.882823 
+L 564.235951 616.40557 
+L 563.492612 615.662231 
+L 563.015359 614.72557 
+L 562.850909 613.687273 
+L 562.850909 422.443636 
+L 563.015359 421.405339 
+L 563.492612 420.468678 
+L 564.235951 419.725339 
+L 565.172612 419.248086 
+L 566.210909 419.083636 
+L 955.418182 419.083636 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--23" class="tf-box">
+    <path d="M 1663.138182 419.083636 
+L 1664.176479 419.248086 
+L 1665.11314 419.725339 
+L 1665.856479 420.468678 
+L 1666.333732 421.405339 
+L 1666.498182 422.443636 
+L 1666.498182 613.687273 
+L 1666.333732 614.72557 
+L 1665.856479 615.662231 
+L 1665.11314 616.40557 
+L 1664.176479 616.882823 
+L 1663.138182 617.047273 
+L 1061.12 617.047273 
+L 1060.081703 616.882823 
+L 1059.145042 616.40557 
+L 1058.401703 615.662231 
+L 1057.92445 614.72557 
+L 1057.76 613.687273 
+L 1057.76 422.443636 
+L 1057.92445 421.405339 
+L 1058.401703 420.468678 
+L 1059.145042 419.725339 
+L 1060.081703 419.248086 
+L 1061.12 419.083636 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--slide-bg, #F3F1EA)"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--24" class="tf-box">
+    <path d="M 1663.138182 419.083636 
+L 1664.176479 419.248086 
+L 1665.11314 419.725339 
+L 1665.856479 420.468678 
+L 1666.333732 421.405339 
+L 1666.498182 422.443636 
+L 1666.498182 613.687273 
+L 1666.333732 614.72557 
+L 1665.856479 615.662231 
+L 1665.11314 616.40557 
+L 1664.176479 616.882823 
+L 1663.138182 617.047273 
+L 1061.12 617.047273 
+L 1060.081703 616.882823 
+L 1059.145042 616.40557 
+L 1058.401703 615.662231 
+L 1057.92445 614.72557 
+L 1057.76 613.687273 
+L 1057.76 422.443636 
+L 1057.92445 421.405339 
+L 1058.401703 420.468678 
+L 1059.145042 419.725339 
+L 1060.081703 419.248086 
+L 1061.12 419.083636 
+L 1663.138182 419.083636 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--25" class="tf-arrow">
+    <path d="M 18.450909 191.425455 
+L 145.433455 191.425455 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--26" class="tf-arrow">
+    <path d="M 1221.08 191.425455 
+L 1369.025116 165.317493 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke-dasharray: 14.933333,10.453333; stroke-dashoffset: 0; stroke: var(--muted, #56616B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--27" class="tf-arrow">
+    <path d="M 444.072727 458.676364 
+L 551.258909 458.676364 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--28" class="tf-arrow">
+    <path d="M 444.072727 577.454545 
+L 551.258909 577.454545 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--29" class="tf-arrow">
+    <path d="M 958.778182 518.065455 
+L 1046.168 518.065455 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--30" class="tf-arrow">
+    <path d="M 157.025455 191.425455 
+L 144.145455 186.665455 
+L 144.145455 196.185455 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--ink, #14202B)"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--31" class="tf-arrow">
+    <path d="M 1380.440727 163.302973 
+L 1366.929497 160.853759 
+L 1368.583933 170.228898 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--muted, #56616B)"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--32" class="tf-arrow">
+    <path d="M 562.850909 458.676364 
+L 549.970909 453.916364 
+L 549.970909 463.436364 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--ink, #14202B)"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--33" class="tf-arrow">
+    <path d="M 562.850909 577.454545 
+L 549.970909 572.694545 
+L 549.970909 582.214545 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--ink, #14202B)"/>
+   </g>
+   <g id="tf-leak-bench-tf-arrow--34" class="tf-arrow">
+    <path d="M 1057.76 518.065455 
+L 1044.88 513.305455 
+L 1044.88 522.825455 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--ink, #14202B)"/>
+   </g>
+   <g id="tf-leak-bench-tf-line--35" class="tf-line">
+    <path d="M 572.749091 92.443636 
+L 596.504727 68.688 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--36" class="tf-box">
+    <path d="M 1594.139636 103.331636 
+L 1597.229806 103.821071 
+L 1600.017489 105.241466 
+L 1602.229806 107.453784 
+L 1603.650202 110.241466 
+L 1604.139636 113.331636 
+L 1604.139636 210.130182 
+L 1603.650202 213.220352 
+L 1602.229806 216.008034 
+L 1600.017489 218.220352 
+L 1597.229806 219.640747 
+L 1594.139636 220.130182 
+L 1420.135273 220.130182 
+L 1417.045103 219.640747 
+L 1414.25742 218.220352 
+L 1412.045103 216.008034 
+L 1410.624708 213.220352 
+L 1410.135273 210.130182 
+L 1410.135273 113.331636 
+L 1410.624708 110.241466 
+L 1412.045103 107.453784 
+L 1414.25742 105.241466 
+L 1417.045103 103.821071 
+L 1420.135273 103.331636 
+z
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: var(--ink, #14202B)"/>
+   </g>
+   <g id="tf-leak-bench-tf-box--37" class="tf-box">
+    <path d="M 1594.139636 103.331636 
+L 1597.229806 103.821071 
+L 1600.017489 105.241466 
+L 1602.229806 107.453784 
+L 1603.650202 110.241466 
+L 1604.139636 113.331636 
+L 1604.139636 210.130182 
+L 1603.650202 213.220352 
+L 1602.229806 216.008034 
+L 1600.017489 218.220352 
+L 1597.229806 219.640747 
+L 1594.139636 220.130182 
+L 1420.135273 220.130182 
+L 1417.045103 219.640747 
+L 1414.25742 218.220352 
+L 1412.045103 216.008034 
+L 1410.624708 213.220352 
+L 1410.135273 210.130182 
+L 1410.135273 113.331636 
+L 1410.624708 110.241466 
+L 1412.045103 107.453784 
+L 1414.25742 105.241466 
+L 1417.045103 103.821071 
+L 1420.135273 103.331636 
+L 1594.139636 103.331636 
+" clip-path="url(#tf-leak-bench-pf0071cb59c)" style="fill: none; stroke: var(--ink, #14202B); stroke-width: 2.986667"/>
+   </g>
+   <g id="tf-leak-bench-tf-label--40" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="231.261818" y="468.616364" transform="rotate(-0 231.261818 468.616364)">flow rate at the nozzle</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--41" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="231.261818" y="586.47142" transform="rotate(-0 231.261818 586.47142)">LeakQ score and dB (camera)</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--42" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="87.738182" y="166.820256" transform="rotate(-0 87.738182 166.820256)">network</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--43" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="201.567273" y="265.703636" transform="rotate(-0 201.567273 265.703636)">valve</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--44" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="409.429091" y="262.833636" transform="rotate(-0 409.429091 262.833636)">regulator</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--45" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="870.747557" y="92.071966" transform="rotate(-0 870.747557 92.071966)">pressure gauge (upstream pressure)</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--46" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="810.305455" y="287.719091" transform="rotate(-0 810.305455 287.719091)">constant-pressure hose</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--47" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="960.757818" y="152.056108" transform="rotate(-0 960.757818 152.056108)">calibrated nozzle</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--48" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--accent-text, #0A6B62)" x="1102.301818" y="272.913381" transform="rotate(-0 1102.301818 272.913381)">choked jet</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--49" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="1522.974545" y="53.07429" transform="rotate(-0 1522.974545 53.07429)">acoustic camera</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--50" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="1522.974545" y="278.711273" transform="rotate(-0 1522.974545 278.711273)">LeakQ score and dB</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--51" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--muted, #56616B)" x="1522.974545" y="328.062182" transform="rotate(-0 1522.974545 328.062182)">but no flow rate</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--52" class="tf-label tf-ink">
+    <text style="font-weight: 700; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--accent-text, #0A6B62)" x="341.654034" y="377.082727" transform="rotate(-0 341.654034 377.082727)">Calibration at each upstream pressure, then cost</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--53" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="760.814545" y="470.777562" transform="rotate(-0 760.814545 470.777562)">two calibration laws</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--54" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 34px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="760.814545" y="535.943244" transform="rotate(-0 760.814545 535.943244)">flow = f(LeakQ)</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--55" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 34px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="760.814545" y="590.383244" transform="rotate(-0 760.814545 590.383244)">flow = f(dB)</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--56" class="tf-label tf-ink">
+    <text style="font-weight: 700; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="1361.634182" y="463.794148" transform="rotate(-0 1361.634182 463.794148)">annual cost of a leak</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--57" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="1361.634182" y="507.935602" transform="rotate(-0 1361.634182 507.935602)">flow × 8,760 h (network pressurised)</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--58" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="1361.634182" y="553.327239" transform="rotate(-0 1361.634182 553.327239)">× specific energy (2021 audit)</text>
+   </g>
+   <g id="tf-leak-bench-tf-label--59" class="tf-label tf-ink">
+    <text style="font-weight: 600; font-size: 28px; font-family: 'Instrument Sans', 'DejaVu Sans'; text-anchor: middle; fill: var(--ink, #14202B)" x="1361.634182" y="598.703562" transform="rotate(-0 1361.634182 598.703562)">× price per kWh</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tf-leak-bench-pf0071cb59c">
+   <rect x="0" y="0" width="1680" height="660"/>
+  </clipPath>
+ </defs>
+</svg>

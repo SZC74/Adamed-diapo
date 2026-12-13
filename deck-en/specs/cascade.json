@@ -1,0 +1,287 @@
+{
+ "xlim": [
+  0,
+  1680
+ ],
+ "ylim": [
+  0,
+  660
+ ],
+ "alt": "Plan view of two patient rooms at atmospheric pressure, served by a corridor at higher pressure. Through each open door, air flows from the corridor into the room.",
+ "elements": [
+  {
+   "id": "corr",
+   "type": "region",
+   "x": 140,
+   "y": 60,
+   "w": 1400,
+   "h": 160,
+   "fill": {
+    "color": "accent",
+    "alpha": 0.12
+   }
+  },
+  {
+   "id": "outer",
+   "type": "polyline",
+   "points": [
+    [
+     140,
+     60
+    ],
+    [
+     1540,
+     60
+    ],
+    [
+     1540,
+     600
+    ],
+    [
+     140,
+     600
+    ],
+    [
+     140,
+     60
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "type": "line",
+   "from": [
+    140,
+    220
+   ],
+   "to": [
+    290,
+    220
+   ]
+  },
+  {
+   "id": "w2",
+   "type": "line",
+   "from": [
+    410,
+    220
+   ],
+   "to": [
+    1270,
+    220
+   ]
+  },
+  {
+   "id": "w3",
+   "type": "line",
+   "from": [
+    1390,
+    220
+   ],
+   "to": [
+    1540,
+    220
+   ]
+  },
+  {
+   "id": "mid",
+   "type": "line",
+   "from": [
+    840,
+    220
+   ],
+   "to": [
+    840,
+    600
+   ]
+  },
+  {
+   "id": "doorA",
+   "type": "line",
+   "from": [
+    410,
+    220
+   ],
+   "to": [
+    410,
+    330
+   ],
+   "width": 0.8
+  },
+  {
+   "id": "doorB",
+   "type": "line",
+   "from": [
+    1390,
+    220
+   ],
+   "to": [
+    1390,
+    330
+   ],
+   "width": 0.8
+  },
+  {
+   "id": "bedA",
+   "type": "box",
+   "x": 520,
+   "y": 400,
+   "w": 230,
+   "h": 110,
+   "radius_px": 8
+  },
+  {
+   "id": "pilA",
+   "type": "box",
+   "x": 690,
+   "y": 415,
+   "w": 44,
+   "h": 80,
+   "radius_px": 6,
+   "z": "front",
+   "allow_overlap": true
+  },
+  {
+   "id": "bedB",
+   "type": "box",
+   "x": 1180,
+   "y": 400,
+   "w": 230,
+   "h": 110,
+   "radius_px": 8
+  },
+  {
+   "id": "pilB",
+   "type": "box",
+   "x": 1350,
+   "y": 415,
+   "w": 44,
+   "h": 80,
+   "radius_px": 6,
+   "z": "front",
+   "allow_overlap": true
+  },
+  {
+   "type": "arrow",
+   "from": [
+    350,
+    100
+   ],
+   "to": [
+    350,
+    330
+   ],
+   "color": "accent",
+   "width": 1.4
+  },
+  {
+   "type": "arrow",
+   "from": [
+    1330,
+    100
+   ],
+   "to": [
+    1330,
+    330
+   ],
+   "color": "accent",
+   "width": 1.4
+  },
+  {
+   "type": "text",
+   "x": 190,
+   "y": 555,
+   "text": "room",
+   "ha": "left",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 190,
+   "y": 510,
+   "text": "P atm",
+   "ha": "left",
+   "color": "accent",
+   "bold": true,
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 880,
+   "y": 555,
+   "text": "room",
+   "ha": "left",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 880,
+   "y": 510,
+   "text": "P atm",
+   "ha": "left",
+   "color": "accent",
+   "bold": true,
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 635,
+   "y": 360,
+   "text": "patient",
+   "color": "muted",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 1295,
+   "y": 360,
+   "text": "patient",
+   "color": "muted",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 840,
+   "y": 158,
+   "text": "corridor",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 840,
+   "y": 110,
+   "text": "P > P atm",
+   "color": "accent",
+   "bold": true,
+   "fixed": true
+  },
+  {
+   "type": "line",
+   "from": [
+    600,
+    400
+   ],
+   "to": [
+    600,
+    510
+   ],
+   "z": "front",
+   "allow_overlap": true,
+   "width": 0.8
+  },
+  {
+   "type": "line",
+   "from": [
+    1260,
+    400
+   ],
+   "to": [
+    1260,
+    510
+   ],
+   "z": "front",
+   "allow_overlap": true,
+   "width": 0.8
+  }
+ ]
+}

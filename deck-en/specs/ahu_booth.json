@@ -1,0 +1,520 @@
+{
+ "xlim": [
+  0,
+  1100
+ ],
+ "ylim": [
+  0,
+  660
+ ],
+ "alt": "Schematic: outdoor air passes through the air handling unit, which supplies it from the top into the weighing booth. In eco mode, the airflow is reduced when the booth is idle. A pressure cascade is maintained between the booth and the room. The extracted air is filtered, then exhausted outdoors with no recirculation.",
+ "elements": [
+  {
+   "id": "inlet",
+   "type": "arrow",
+   "from": [
+    5,
+    500
+   ],
+   "to": [
+    138,
+    500
+   ],
+   "color": "accent"
+  },
+  {
+   "id": "ahu",
+   "type": "box",
+   "x": 140,
+   "y": 445,
+   "w": 330,
+   "h": 110
+  },
+  {
+   "id": "d1",
+   "type": "line",
+   "from": [
+    250,
+    445
+   ],
+   "to": [
+    250,
+    555
+   ],
+   "allow_overlap": true,
+   "z": "front"
+  },
+  {
+   "id": "d2",
+   "type": "line",
+   "from": [
+    360,
+    445
+   ],
+   "to": [
+    360,
+    555
+   ],
+   "allow_overlap": true,
+   "z": "front"
+  },
+  {
+   "id": "coil",
+   "type": "polyline",
+   "points": [
+    [
+     180,
+     530
+    ],
+    [
+     215,
+     515
+    ],
+    [
+     180,
+     500
+    ],
+    [
+     215,
+     485
+    ],
+    [
+     180,
+     470
+    ]
+   ],
+   "allow_overlap": true,
+   "z": "front"
+  },
+  {
+   "id": "filt",
+   "type": "line",
+   "from": [
+    280,
+    465
+   ],
+   "to": [
+    330,
+    535
+   ],
+   "allow_overlap": true,
+   "z": "front"
+  },
+  {
+   "id": "fan",
+   "type": "circle",
+   "x": 415,
+   "y": 500,
+   "r": 34,
+   "z": "front",
+   "allow_overlap": true
+  },
+  {
+   "id": "fanb",
+   "type": "polygon",
+   "points": [
+    [
+     402,
+     516
+    ],
+    [
+     402,
+     484
+    ],
+    [
+     432,
+     500
+    ]
+   ],
+   "fill": "none",
+   "z": "front",
+   "allow_overlap": true
+  },
+  {
+   "id": "supply",
+   "type": "polyline",
+   "points": [
+    [
+     470,
+     500
+    ],
+    [
+     880,
+     500
+    ],
+    [
+     880,
+     386
+    ]
+   ]
+  },
+  {
+   "id": "supply_dir",
+   "type": "polygon",
+   "points": [
+    [
+     702,
+     509
+    ],
+    [
+     702,
+     491
+    ],
+    [
+     722,
+     500
+    ]
+   ],
+   "fill": "ink",
+   "stroke": false,
+   "allow_overlap": true,
+   "z": "front"
+  },
+  {
+   "id": "diff",
+   "type": "polyline",
+   "points": [
+    [
+     865,
+     371
+    ],
+    [
+     850,
+     386
+    ],
+    [
+     910,
+     386
+    ],
+    [
+     895,
+     371
+    ]
+   ],
+   "touches": [
+    "booth"
+   ]
+  },
+  {
+   "id": "booth",
+   "type": "polyline",
+   "points": [
+    [
+     960,
+     250
+    ],
+    [
+     960,
+     370
+    ],
+    [
+     560,
+     370
+    ],
+    [
+     560,
+     60
+    ]
+   ]
+  },
+  {
+   "id": "floor",
+   "type": "line",
+   "from": [
+    520,
+    60
+   ],
+   "to": [
+    1095,
+    60
+   ]
+  },
+  {
+   "id": "down",
+   "type": "arrow",
+   "from": [
+    880,
+    345
+   ],
+   "to": [
+    880,
+    250
+   ],
+   "color": "accent"
+  },
+  {
+   "id": "top",
+   "type": "box",
+   "x": 690,
+   "y": 112,
+   "w": 200,
+   "h": 12,
+   "radius_px": 2
+  },
+  {
+   "id": "leg1",
+   "type": "line",
+   "from": [
+    708,
+    60
+   ],
+   "to": "top.bottom+0.09",
+   "touches": [
+    "floor"
+   ]
+  },
+  {
+   "id": "leg2",
+   "type": "line",
+   "from": [
+    872,
+    60
+   ],
+   "to": "top.bottom+0.91",
+   "touches": [
+    "floor"
+   ]
+  },
+  {
+   "id": "base",
+   "type": "box",
+   "x": 762,
+   "y": 124,
+   "w": 92,
+   "h": 20,
+   "rests_on": [
+    "top"
+   ],
+   "radius_px": 2
+  },
+  {
+   "id": "disp",
+   "type": "box",
+   "x": 772,
+   "y": 129,
+   "w": 26,
+   "h": 10,
+   "fill": "ink",
+   "z": "front",
+   "allow_overlap": true
+  },
+  {
+   "id": "shield",
+   "type": "box",
+   "x": 770,
+   "y": 144,
+   "w": 76,
+   "h": 48,
+   "fill": "none",
+   "rests_on": [
+    "base"
+   ]
+  },
+  {
+   "id": "pan",
+   "type": "line",
+   "from": [
+    790,
+    152
+   ],
+   "to": [
+    826,
+    152
+   ],
+   "allow_overlap": true
+  },
+  {
+   "id": "pot1",
+   "type": "box",
+   "x": 704,
+   "y": 124,
+   "w": 20,
+   "h": 28,
+   "rests_on": [
+    "top"
+   ],
+   "radius_px": 2
+  },
+  {
+   "id": "pot2",
+   "type": "box",
+   "x": 730,
+   "y": 124,
+   "w": 16,
+   "h": 18,
+   "rests_on": [
+    "top"
+   ],
+   "radius_px": 2
+  },
+  {
+   "id": "exh1",
+   "type": "line",
+   "from": [
+    560,
+    170
+   ],
+   "to": [
+    420,
+    170
+   ],
+   "color": "muted"
+  },
+  {
+   "id": "exh3",
+   "type": "arrow",
+   "from": [
+    380,
+    170
+   ],
+   "to": [
+    5,
+    170
+   ],
+   "color": "muted"
+  },
+  {
+   "id": "filt2",
+   "type": "box",
+   "x": 380,
+   "y": 152,
+   "w": 40,
+   "h": 36,
+   "fill": "none"
+  },
+  {
+   "id": "filt2d",
+   "type": "line",
+   "from": [
+    385,
+    156
+   ],
+   "to": [
+    415,
+    184
+   ],
+   "z": "front",
+   "allow_overlap": true
+  },
+  {
+   "type": "text",
+   "x": 38,
+   "y": 545,
+   "text": "outdoor air",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 305,
+   "y": 595,
+   "text": "air handling unit",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 760,
+   "y": 545,
+   "text": "airflow reduced when idle (eco mode)",
+   "color": "accent",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 112,
+   "text": "exhaust, no recirculation",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 580,
+   "y": 310,
+   "text": "weighing booth",
+   "ha": "left",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 1095,
+   "y": 150,
+   "text": "pressure",
+   "ha": "right",
+   "color": "muted",
+   "fixed": true
+  },
+  {
+   "type": "text",
+   "x": 0,
+   "y": 40,
+   "text": "BMS: building management system",
+   "ha": "left",
+   "color": "muted",
+   "fixed": true
+  },
+  {
+   "id": "casc",
+   "type": "line",
+   "from": [
+    992,
+    218
+   ],
+   "to": [
+    1073,
+    218
+   ]
+  },
+  {
+   "id": "casc_l",
+   "type": "polygon",
+   "points": [
+    [
+     972,
+     218
+    ],
+    [
+     992,
+     227
+    ],
+    [
+     992,
+     209
+    ]
+   ],
+   "fill": "ink",
+   "stroke": false,
+   "allow_overlap": true,
+   "z": "front"
+  },
+  {
+   "id": "casc_r",
+   "type": "polygon",
+   "points": [
+    [
+     1093,
+     218
+    ],
+    [
+     1073,
+     227
+    ],
+    [
+     1073,
+     209
+    ]
+   ],
+   "fill": "ink",
+   "stroke": false,
+   "allow_overlap": true,
+   "z": "front"
+  },
+  {
+   "type": "text",
+   "x": 1095,
+   "y": 100,
+   "text": "cascade",
+   "ha": "right",
+   "color": "muted",
+   "fixed": true
+  }
+ ]
+}
