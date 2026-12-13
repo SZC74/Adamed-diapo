@@ -27,40 +27,58 @@ Clean flat isometric technical illustration, like a figure in a modern engineeri
 
 ## 1. Slide 3: weighing booth and air handling unit (`booth_ahu`)
 
-### Full prompt
+Version 2, after the first draft: the outdoor air louvre is connected straight to the unit, the exhaust leaves through a louvre directly below the intake, the air handling unit is detailed section by section, and the booth is closed by a glass partition with a glass door.
+
+### Edit prompt (in the same Gemini chat as the first draft, keeps its style)
+
+If one edit doesn't get everything right, do it in two passes: points 1 to 3 and 5 first (the layout), then point 4 (the air handling unit).
 
 ```
-A clean flat isometric technical illustration of a pharmaceutical weighing booth supplied by an air handling unit, drawn as a cutaway so the inside of the equipment is visible. Layout on a wide canvas, read from left to right. In the upper left, a rectangular modular air handling unit on a low plinth, its side panel cut away to show three sections in a row: a pleated air filter, a finned heating and cooling coil, and a fan. At the far left, outdoor air enters the unit through a louvred grille in a short section of outside wall. From the right end of the unit, a rectangular supply duct runs to the right, then turns down and connects to the top of the booth. In the lower middle, the weighing booth: an open-fronted stainless steel enclosure with a perforated ceiling diffuser panel. Inside it, a stainless steel bench with a laboratory analytical balance and two or three small containers. From the lower left side of the booth, an exhaust duct runs left along the floor, through a small filter box, and leaves the building through a second louvred grille at the lower left. There is no duct returning from the booth to the air handling unit: the air is used once, then exhausted. Leave plain empty background to the right of the booth (about one fifth of the image width), above the air handling unit, and in the bottom left corner. Everything stands on one simple floor line. No other walls, no furniture, no people.
+Edit this illustration. Keep the style, colours, line weight, camera angle and the inside of the weighing booth (bench, balance, containers) exactly the same. Make these changes:
+1. Outside wall: use one single wall section on the left with two louvres stacked vertically, the outdoor air intake louvre at the top and the exhaust louvre directly below it. Remove the second wall at the lower left.
+2. Connect the upper louvre to the inlet end of the air handling unit with a short straight duct, so outdoor air goes straight from the louvre into the unit.
+3. Route the exhaust duct from the lower left side of the booth along the floor, through the filter box and then a small extract fan, into the lower louvre.
+4. Make the air handling unit more detailed and technically correct. Its sections, in airflow order from the intake: a motorised inlet damper with parallel blades and an actuator, a panel prefilter, a bag filter with deep pockets, a heating coil, a cooling coil with a condensate drain pan underneath and a drain pipe with a trap, then a plug fan (open impeller, no scroll housing) with its motor, discharging through the end panel into the teal supply duct through a short flexible connector. Each coil has two water pipes leaving the casing, with a control valve on one of them. The casing has hinged access doors with handles on the filter, coil and fan sections, and stands on a base frame.
+5. Close the front of the weighing booth with a full-height clear glass partition with a glass door, drawn as thin outlines with a very light tint so the bench and the balance stay fully visible. Remove the loose floor rail in front of the booth.
+No text, numbers, labels, arrows, airflow lines, smoke or logos. Keep plain empty background to the right of the booth.
+```
+
+### Full prompt (to regenerate from scratch)
+
+```
+A clean flat isometric technical illustration of a pharmaceutical weighing booth supplied by a once-through air handling unit, drawn as a cutaway so the inside of the equipment is visible. Layout on a wide canvas, read from left to right.
+On the far left, one section of outside wall with two louvres stacked vertically: the outdoor air intake louvre at the top, the exhaust louvre directly below it.
+The upper louvre connects through a short straight duct to the inlet end of a rectangular modular air handling unit standing on a base frame in the upper left. The unit's side panel is cut away to show its sections, in airflow order: a motorised inlet damper with parallel blades and an actuator, a panel prefilter, a bag filter with deep pockets, a heating coil, a cooling coil with a condensate drain pan underneath and a drain pipe with a trap, then a plug fan (open impeller, no scroll housing) with its motor. Each coil has two water pipes leaving the casing, with a control valve on one of them. The casing has hinged access doors with handles on the filter, coil and fan sections.
+From the fan end of the unit, through a short flexible connector, a rectangular supply duct runs to the right, then turns down and connects to the top of the booth.
+In the lower middle, the weighing booth: a stainless steel enclosure with a perforated ceiling diffuser panel, its front closed by a full-height clear glass partition with a glass door, drawn as thin outlines with a very light tint so the inside stays fully visible. Inside, a stainless steel bench with a laboratory analytical balance and two or three small containers.
+From the lower left side of the booth, an exhaust duct runs left along the floor, through a small filter box and then a small extract fan, into the lower louvre. There is no duct returning from the booth to the air handling unit: the air is used once, then exhausted.
+Leave plain empty background to the right of the booth (about one fifth of the image width) and above the air handling unit. Everything stands on one simple floor line. No other walls, no furniture, no people.
 Style: clean flat isometric technical illustration, like a figure in a modern engineering textbook. Thin, even dark outlines (#14202B). Flat fills, no gradients, no textures, no shadows except a very light flat floor shadow. Warm light beige background #F3F1EA filling the whole image edge to edge. Metal parts in light and mid greys (#D6D3C8, #56616B), dark details in #14202B. Use the teal #0E8A7E only on the supply duct.
-Aspect ratio 16:9, with all equipment inside the central 90% of the width.
+Aspect ratio 16:9, 2K or 4K, with all equipment inside the central 90% of the width.
 No text, letters, numbers, labels, arrows, logos, watermarks or border anywhere in the image. No airflow arrows, air streams, smoke, mist or coloured air. No pressure gauges or screens.
 ```
 
-### Short prompt
+### Avoid (add as a last sentence if needed)
 
 ```
-Flat isometric cutaway illustration: air handling unit (filter, coil, fan) upper left, outdoor air in through a wall louvre at far left, supply duct to the top of an open-front stainless steel pharmaceutical weighing booth with a balance on a bench, exhaust duct from the booth through a filter box out through a lower-left louvre, no return duct. Empty background right of the booth. Thin dark outlines, flat fills, beige background #F3F1EA, greys, teal #0E8A7E on the supply duct only. 16:9. No text, numbers, arrows, airflow, logos or people.
-```
-
-### Avoid (the Gemini app has no negative-prompt field: add this as a last sentence if needed)
-
-```
-Do not include: text, letters, numbers, labels, arrows, airflow lines, smoke, mist, people, logos, brand names, pressure gauges, screens, a return duct from the booth to the air handling unit, a fume hood sash, a glovebox, photographic rendering.
+Do not include: text, letters, numbers, labels, arrows, airflow lines, smoke, mist, people, logos, brand names, pressure gauges, screens, a return duct from the booth to the air handling unit, an open-fronted booth, a fume hood sash, a glovebox, a scroll-housed fan, photographic rendering.
 ```
 
 ### Reject an output that shows
-- any arrow, air stream, smoke or colour gradient showing which way air moves between the booth and the room (the direction of the cascade must stay confidential)
+- any arrow, air stream, smoke, gap under the door or colour gradient showing which way air moves between the booth and the room (the direction of the cascade must stay confidential)
+- an intake louvre not connected to the air handling unit, or an exhaust louvre anywhere but directly below the intake
+- AHU sections in the wrong order, coils without pipes, a drain pan missing under the cooling coil
 - a duct returning from the booth to the air handling unit (the booth runs on outdoor air only, with no recirculation)
-- a booth that looks like a fume hood with a glass sash, a glovebox or an isolator
-- a fan unit on top of the booth instead of the supply duct
+- an open-fronted booth, a fume hood sash, a glovebox or an isolator
 - people, logos, the Adamed name, or any text or numbers
 
 ### Tick before sending
-- [ ] outdoor air enters the air handling unit through a wall louvre
-- [ ] the air handling unit shows filter, coil and fan sections
+- [ ] one wall, intake louvre on top, exhaust louvre directly below
+- [ ] the intake louvre is connected to the air handling unit by a short duct
+- [ ] the unit shows, in order: damper, prefilter, bag filter, heating coil, cooling coil with drain pan, plug fan with motor
 - [ ] the supply duct connects to the top of the booth
-- [ ] the booth contains a bench with a balance
-- [ ] the exhaust leaves the booth through a filter box and goes outside
+- [ ] the booth is closed by a glass partition with a glass door, and the balance is visible through it
+- [ ] the exhaust runs from the booth through the filter box and extract fan to the lower louvre
 - [ ] no return duct, no airflow arrows, no text or numbers
 - [ ] empty background to the right of the booth (the cascade double arrow goes there)
 
