@@ -27,18 +27,23 @@ Clean flat isometric technical illustration, like a figure in a modern engineeri
 
 ## 1. Slide 3: weighing booth and air handling unit (`booth_ahu`)
 
-Version 2, after the first draft: the outdoor air louvre is connected straight to the unit, the exhaust leaves through a louvre directly below the intake, the air handling unit is detailed section by section, and the booth is closed by a glass partition with a glass door.
+Version 3, after the first draft:
+- the outdoor air louvre is connected straight to the unit
+- the exhaust leaves through a louvre directly below the intake
+- the air handling unit is detailed section by section, with a centrifugal fan in a scroll housing
+- the glycol heat recovery loop is back: one coil in the air handling unit, one in a compact extract unit below it
+- the booth is closed by a glass partition with a glass door
 
 ### Edit prompt (in the same Gemini chat as the first draft, keeps its style)
 
-If one edit doesn't get everything right, do it in two passes: points 1 to 3 and 5 first (the layout), then point 4 (the air handling unit).
+If one edit doesn't get everything right, do it in two passes: points 1, 2 and 5 first (the layout), then points 3 and 4 (the equipment).
 
 ```
 Edit this illustration. Keep the style, colours, line weight, camera angle and the inside of the weighing booth (bench, balance, containers) exactly the same. Make these changes:
 1. Outside wall: use one single wall section on the left with two louvres stacked vertically, the outdoor air intake louvre at the top and the exhaust louvre directly below it. Remove the second wall at the lower left.
 2. Connect the upper louvre to the inlet end of the air handling unit with a short straight duct, so outdoor air goes straight from the louvre into the unit.
-3. Route the exhaust duct from the lower left side of the booth along the floor, through the filter box and then a small extract fan, into the lower louvre.
-4. Make the air handling unit more detailed and technically correct. Its sections, in airflow order from the intake: a motorised inlet damper with parallel blades and an actuator, a panel prefilter, a bag filter with deep pockets, a heating coil, a cooling coil with a condensate drain pan underneath and a drain pipe with a trap, then a plug fan (open impeller, no scroll housing) with its motor, discharging through the end panel into the teal supply duct through a short flexible connector. Each coil has two water pipes leaving the casing, with a control valve on one of them. The casing has hinged access doors with handles on the filter, coil and fan sections, and stands on a base frame.
+3. Route the exhaust duct from the lower left side of the booth along the floor to a compact extract unit standing next to the wall, below the air handling unit. The extract unit contains, in airflow order, a filter section, a heat recovery coil and an extract fan, and discharges into the lower louvre. Connect the heat recovery coil of the extract unit to the heat recovery coil of the air handling unit with a closed loop of two pipes running vertically between the two units, with a small circulation pump on one pipe.
+4. Make the air handling unit more detailed and technically correct. Its sections, in airflow order from the intake: a motorised inlet damper with parallel blades and an actuator, a panel prefilter, a bag filter with deep pockets, the heat recovery coil, a heating coil, a cooling coil with a condensate drain pan underneath and a drain pipe with a trap, then a centrifugal fan in a scroll housing driven by an electric motor through a belt drive. The scroll outlet discharges through the end panel into the teal supply duct through a short flexible connector. Each coil has two water pipes leaving the casing, with a control valve on the heating and cooling coil pipes. The casing has hinged access doors with handles on the filter, coil and fan sections, and stands on a base frame.
 5. Close the front of the weighing booth with a full-height clear glass partition with a glass door, drawn as thin outlines with a very light tint so the bench and the balance stay fully visible. Remove the loose floor rail in front of the booth.
 No text, numbers, labels, arrows, airflow lines, smoke or logos. Keep plain empty background to the right of the booth.
 ```
@@ -46,12 +51,12 @@ No text, numbers, labels, arrows, airflow lines, smoke or logos. Keep plain empt
 ### Full prompt (to regenerate from scratch)
 
 ```
-A clean flat isometric technical illustration of a pharmaceutical weighing booth supplied by a once-through air handling unit, drawn as a cutaway so the inside of the equipment is visible. Layout on a wide canvas, read from left to right.
+A clean flat isometric technical illustration of a pharmaceutical weighing booth supplied by a once-through air handling unit with a glycol run-around heat recovery loop, drawn as a cutaway so the inside of the equipment is visible. Layout on a wide canvas, read from left to right.
 On the far left, one section of outside wall with two louvres stacked vertically: the outdoor air intake louvre at the top, the exhaust louvre directly below it.
-The upper louvre connects through a short straight duct to the inlet end of a rectangular modular air handling unit standing on a base frame in the upper left. The unit's side panel is cut away to show its sections, in airflow order: a motorised inlet damper with parallel blades and an actuator, a panel prefilter, a bag filter with deep pockets, a heating coil, a cooling coil with a condensate drain pan underneath and a drain pipe with a trap, then a plug fan (open impeller, no scroll housing) with its motor. Each coil has two water pipes leaving the casing, with a control valve on one of them. The casing has hinged access doors with handles on the filter, coil and fan sections.
-From the fan end of the unit, through a short flexible connector, a rectangular supply duct runs to the right, then turns down and connects to the top of the booth.
+The upper louvre connects through a short straight duct to the inlet end of a rectangular modular air handling unit standing on a base frame in the upper left. The unit's side panel is cut away to show its sections, in airflow order: a motorised inlet damper with parallel blades and an actuator, a panel prefilter, a bag filter with deep pockets, a heat recovery coil, a heating coil, a cooling coil with a condensate drain pan underneath and a drain pipe with a trap, then a centrifugal fan in a scroll housing driven by an electric motor through a belt drive. Each coil has two water pipes leaving the casing, with a control valve on the heating and cooling coil pipes. The casing has hinged access doors with handles on the filter, coil and fan sections.
+The fan's scroll outlet discharges through the end panel, through a short flexible connector, into a rectangular supply duct that runs to the right, then turns down and connects to the top of the booth.
 In the lower middle, the weighing booth: a stainless steel enclosure with a perforated ceiling diffuser panel, its front closed by a full-height clear glass partition with a glass door, drawn as thin outlines with a very light tint so the inside stays fully visible. Inside, a stainless steel bench with a laboratory analytical balance and two or three small containers.
-From the lower left side of the booth, an exhaust duct runs left along the floor, through a small filter box and then a small extract fan, into the lower louvre. There is no duct returning from the booth to the air handling unit: the air is used once, then exhausted.
+From the lower left side of the booth, an exhaust duct runs left along the floor to a compact extract unit standing next to the wall, below the air handling unit. The extract unit contains, in airflow order, a filter section, a heat recovery coil and an extract fan, and discharges into the lower louvre. The two heat recovery coils are connected by a closed loop of two pipes running vertically between the two units, with a small circulation pump on one pipe. There is no duct returning from the booth to the air handling unit: the air is used once, then exhausted.
 Leave plain empty background to the right of the booth (about one fifth of the image width) and above the air handling unit. Everything stands on one simple floor line. No other walls, no furniture, no people.
 Style: clean flat isometric technical illustration, like a figure in a modern engineering textbook. Thin, even dark outlines (#14202B). Flat fills, no gradients, no textures, no shadows except a very light flat floor shadow. Warm light beige background #F3F1EA filling the whole image edge to edge. Metal parts in light and mid greys (#D6D3C8, #56616B), dark details in #14202B. Use the teal #0E8A7E only on the supply duct.
 Aspect ratio 16:9, 2K or 4K, with all equipment inside the central 90% of the width.
@@ -61,13 +66,15 @@ No text, letters, numbers, labels, arrows, logos, watermarks or border anywhere 
 ### Avoid (add as a last sentence if needed)
 
 ```
-Do not include: text, letters, numbers, labels, arrows, airflow lines, smoke, mist, people, logos, brand names, pressure gauges, screens, a return duct from the booth to the air handling unit, an open-fronted booth, a fume hood sash, a glovebox, a scroll-housed fan, photographic rendering.
+Do not include: text, letters, numbers, labels, arrows, airflow lines, smoke, mist, people, logos, brand names, pressure gauges, screens, a return duct from the booth to the air handling unit, an open-fronted booth, a fume hood sash, a glovebox, photographic rendering.
 ```
 
 ### Reject an output that shows
 - any arrow, air stream, smoke, gap under the door or colour gradient showing which way air moves between the booth and the room (the direction of the cascade must stay confidential)
 - an intake louvre not connected to the air handling unit, or an exhaust louvre anywhere but directly below the intake
 - AHU sections in the wrong order, coils without pipes, a drain pan missing under the cooling coil
+- a fan outlet that doesn't line up with the supply duct
+- heat recovery coils that are not connected to each other by the pipe loop, or a loop with no pump
 - a duct returning from the booth to the air handling unit (the booth runs on outdoor air only, with no recirculation)
 - an open-fronted booth, a fume hood sash, a glovebox or an isolator
 - people, logos, the Adamed name, or any text or numbers
@@ -75,10 +82,11 @@ Do not include: text, letters, numbers, labels, arrows, airflow lines, smoke, mi
 ### Tick before sending
 - [ ] one wall, intake louvre on top, exhaust louvre directly below
 - [ ] the intake louvre is connected to the air handling unit by a short duct
-- [ ] the unit shows, in order: damper, prefilter, bag filter, heating coil, cooling coil with drain pan, plug fan with motor
-- [ ] the supply duct connects to the top of the booth
+- [ ] the unit shows, in order: damper, prefilter, bag filter, heat recovery coil, heating coil, cooling coil with drain pan, centrifugal fan with motor
+- [ ] the fan outlet lines up with the supply duct, and the duct connects to the top of the booth
 - [ ] the booth is closed by a glass partition with a glass door, and the balance is visible through it
-- [ ] the exhaust runs from the booth through the filter box and extract fan to the lower louvre
+- [ ] the exhaust runs from the booth to the extract unit (filter, recovery coil, fan) and out through the lower louvre
+- [ ] the two recovery coils are joined by a pipe loop with a pump
 - [ ] no return duct, no airflow arrows, no text or numbers
 - [ ] empty background to the right of the booth (the cascade double arrow goes there)
 
