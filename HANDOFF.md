@@ -10,7 +10,47 @@ Two decks, same content:
 - `deck/`: French, the original. Reviewed 7.8/10 (14 Dec), delivered (PDF + PPTX).
 - `deck-en/`: English translation. Reviewed 7.7/10, delivered (PDF + PPTX).
 
-Repo: `szc74/adamed-diapo`, branch `claude/laughing-dijkstra-jw52vc` (commit and push there only).
+Repo: `szc74/adamed-diapo`, branch `claude/laughing-dijkstra-jw52vc` (commit and push there only). Earlier context also lives in the user's claude.ai project "presentation stage adamed".
+
+## 1b. The internship in context
+
+Everything below comes from the user or from the deck. Numbers marked internal must never go on a slide.
+
+### The company and the site
+- Adamed Pharma is a Polish pharmaceutical group. Public figure used on slide 2: over 3 billion tablets per year (about 8.2 million per day, 3 billion / 365), source the Adamed employer profile on pracodawcy.pracuj.pl (the page blocks automated access, so reviews can't verify it).
+- The internship took place at the Pabianice production and logistics centre (tablets and capsules made in cleanrooms), in the qualification team.
+- GMP constraint: any change to an installation goes through change control (EudraLex vol. 4, Annex 15, §11), documented and assessed before it is made. Hence the angle of the whole internship: estimate savings while touching the installations as little as possible.
+- Earlier speaker notes said the internship looked at about ten improvement leads, three of them about energy. The deck presents these three as "3 sujets traités".
+- Confidentiality asked by the site: no energy amounts, savings or leak campaign figures, and nothing that shows the direction of the pressure cascade or how the site is organised (corridors and zones). That is why R1 uses a generic hospital example.
+
+### Topic 1: eco mode of the weighing booths (slide 3, backup R2)
+- The weighing booths run on outdoor air only (once-through, no recirculation). Each booth is closed off from its room by a glass partition with a glass door. Air handling unit: filters, glycol run-around heat recovery (one coil on the intake, one on the exhaust), heating coil, cooling coil, centrifugal fan. The exhaust leaves below the intake on the same wall.
+- An eco mode already exists to reduce the airflow when a booth is not in use, but it is not used: the pressure cascade between the booth and the room briefly reverses when the operating mode changes. Fixing it means modifying the control of the systems that maintain the pressure cascade, a heavy change under GMP.
+- Question: does the gain justify that modification?
+- Method: one year of BMS (GTB) data, about 3 million rows, setpoints in % per component. Processed with Python and Excel into hourly energy per component, summed over the year (E_full, E_reduced), then a reduced-airflow scenario weighted by τ, the share of time with weighing (taken from production schedules over several months). Coil power taken as setpoint u × rated power (manufacturer data). Fan electricity included; energy assumed proportional to airflow, a prudent assumption for the fan.
+- Result: yes, the gain justifies modifying the pressure cascade control. The site decided to do it. The amounts are internal.
+- Q&A material: the user and Claude discussed how a reduced airflow affects the run-around recovery (both air sides are reduced together). Be ready to explain it orally.
+
+### Topic 2: low pressure drop filters (slide 4, backup R3)
+- Question: is a more expensive filter with a lower pressure drop cost-effective?
+- Constraint: a filter clogs over several months and there is no continuous measurement, so a full cycle could not be observed during the internship. Airflow is kept constant by variable-speed fans, so pressure drop avoided is electricity saved.
+- Method: Eurovent 4/24 average pressure drop (2 Δp0 + Δp_final) / 3 and W = qV Δp t / (1000 η). Default η = 0.5 (Eurovent 4/21); the user remembered 0.6, the source says 0.5. Replacement threshold 3 × Δp0: an assumption Eurovent takes from EN 13053, which the site also uses.
+- Deliverable: an Excel comparison tool with a sensitivity analysis on service life (and on motor and fan efficiency, kept for questions). It gives the minimum service life that makes the new filter cost-effective. The gain itself was not quantified. A pilot trial is proposed to measure the real service life.
+- Lesson (removed from the slides, usable orally): the existing sensors were inventoried too late, which cost one to two weeks on this topic.
+
+### Topic 3: compressed air leaks (slides 5 and 6, backup R4)
+- A leak costs money all the time, because the compressors make up for it. The site has a Fluke ii500 acoustic imager. It locates leaks and shows a LeakQ score (1 to 10), a level in dB and the distance, but no flow rate.
+- With no suitable flow meter, the user built a calibration bench: compressed air network, valve, regulator, pressure gauge (upstream pressure), constant-pressure hose, calibrated nozzle in choked flow, filmed by the camera. Above the critical pressure ratio (p0/patm > 1.89) the mass flow depends only on upstream conditions: ṁ = Cd A p0 Ψ / √(R T0), Ψ ≈ 0.685 for air. T0 taken as ambient temperature (a rotameter purchase was already planned). The standard ISO 9300 was not accessible. Cd from Ward-Smith 1979.
+- Output: two calibration laws, flow = f(LeakQ) and flow = g(dB). Annual cost of a leak = flow (at 1 bar, the same volume the compressors draw in) × 8,760 h (network pressurised all year, site information) × specific energy in kWh/m³ (2021 site energy audit, internal) × kWh price.
+- Deliverable: a web app that reads the camera photos, extracts the score, dB and distance, estimates the flow rate and annual cost of each leak, ranks them, flags readings outside the calibrated range, and produces a report.
+- Limit: field leaks were smaller than the bench range, so their flow rates were extrapolated. The site bought a rotameter to calibrate at low flow rates. A colleague continues the calibration after the internship.
+- Lesson (removed from the slides, usable orally): choked flow is a simple way to get a reference gas flow rate.
+
+### Overall
+- Skills shown on slide 8: processing large datasets (Python), designing a test bench, developing a tool for the site.
+- Another lesson the user wanted to keep in mind: most of the work in estimating a saving is modelling the current system.
+- Talk: 7 minutes, target 6:45. The user once timed 7:30 and cut the notes. They now speak freely rather than reading the script.
+- Likely jury questions: what the pressure cascade is (R1), how the eco-mode energy was computed (R2), the Eurovent method and the ×3 threshold (R3), the choked-flow formula and its validity (R4), the heat recovery, why the amounts are not shown, and "M1 internship" vs the M2 programme on the title slide.
 
 ## 2. Standing instructions from the user
 
