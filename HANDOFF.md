@@ -20,7 +20,6 @@ Everything below comes from the user or from the deck. Numbers marked internal m
 - Adamed Pharma is a Polish pharmaceutical group. Public figure used on slide 2: over 3 billion tablets per year (about 8.2 million per day, 3 billion / 365), source the Adamed employer profile on pracodawcy.pracuj.pl (the page blocks automated access, so reviews can't verify it).
 - The internship took place at the Pabianice production and logistics centre (tablets and capsules made in cleanrooms), in the qualification team.
 - GMP constraint: any change to an installation goes through change control (EudraLex vol. 4, Annex 15, §11), documented and assessed before it is made. Hence the angle of the whole internship: estimate savings while touching the installations as little as possible.
-- Earlier speaker notes said the internship looked at about ten improvement leads, three of them about energy. The deck presents these three as "3 sujets traités".
 - Confidentiality asked by the site: no energy amounts, savings or leak campaign figures, and nothing that shows the direction of the pressure cascade or how the site is organised (corridors and zones). That is why R1 uses a generic hospital example.
 
 ### Topic 1: eco mode of the weighing booths (slide 3, backup R2)
