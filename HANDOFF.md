@@ -7,7 +7,7 @@ State on 14 December 2026. Read this first in a new session.
 A 7-minute M1 internship defence (author: Szymon Ciolek, M2 Process Engineering, UGA; internship at Adamed Pharma, Pabianice, Poland, qualification team). Topic: estimating energy savings on a GMP pharmaceutical site while touching the installations as little as possible. Three topics: eco mode of the weighing booths, low pressure drop filters, compressed air leaks (calibration bench + app).
 
 Two decks, same content:
-- `deck/`: French, the original. Reviewed 7.4/10, delivered (PDF + PPTX).
+- `deck/`: French, the original. Reviewed 7.8/10 (14 Dec), delivered (PDF + PPTX).
 - `deck-en/`: English translation. Reviewed 7.7/10, delivered (PDF + PPTX).
 
 Repo: `szc74/adamed-diapo`, branch `claude/laughing-dijkstra-jw52vc` (commit and push there only).
@@ -24,6 +24,7 @@ Repo: `szc74/adamed-diapo`, branch `claude/laughing-dijkstra-jw52vc` (commit and
 - Never disclose the direction of the pressure cascade between the weighing booth and the room (no airflow arrows, no "dépression"/"surpression" for the booth).
 - R1 keeps its generic hospital example (rooms and a corridor at higher pressure).
 - Do not add T0 to the R4 equation slide (rejected by the user).
+- No background dot grid (removed at the user's request, it looked bad in the PDF).
 - Talk is 7 min, target 6:45 or less. The user said they no longer follow the scripted notes closely.
 
 ## 3. Repo layout
