@@ -16,7 +16,7 @@ Repo: `szc74/adamed-diapo`, branch `claude/laughing-dijkstra-jw52vc` (commit and
 
 - Send the HTML after every change (SendUserFile), then commit and push.
 - Answer in the language the user writes in (recently English; the deck work began in French).
-- Never use the em dash "—" anywhere (slides, notes, files, replies).
+- Never use the em dash (U+2014) anywhere (slides, notes, files, replies).
 - Ask before any content change the user did not request: they want exact control of the wording. Flag problems separately, labelled by severity (fatal / material / nitpick).
 - Slides: cold, professional tone, no "je"/"I" on slides. First person is fine in speaker notes.
 - Short plain sentences. Avoid ";" and chains of "," and ":".
